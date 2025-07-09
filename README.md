@@ -7,7 +7,7 @@ Welcome to my cybersecurity portfolio! This repository showcases hands-on projec
 ## 📁 Project Index
 
 -[Professional Statement](professional-statement/README.md)
--[Linux File Permissions](linux-permission/README.md)
+-[Linux File Permissions](network-audit/linux-permission/README.md)
 -[SQL Query Filters](sql-queries/README.md)
 -[Netwwork Security Audit](network-audit/README.md)
 
